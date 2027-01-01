@@ -269,3 +269,5 @@ Verification covers project-index completeness, trees/tables, relative links and
 ## Author information
 
 Repository-wide author/contact details are not established by the current files. Earlier documentation for [startup profit analysis](startup-profit-regression/README.md#attribution) credits **Ajith**; that attribution is preserved for that project only. No account handle, personal path, or repository-wide authorship is inferred from the execution environment.
+#   M i n i - P r o j e c t - M L  
+ 
