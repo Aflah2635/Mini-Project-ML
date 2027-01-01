@@ -26,19 +26,19 @@ The collection demonstrates data inspection, cleaning, visualization, feature pr
 
 | Project name | Description | ML category | Algorithm | Technologies | Project link |
 | --- | --- | --- | --- | --- | --- |
-| Advertising Sales Prediction | Estimate product sales from TV, radio, and newspaper advertising budgets. The notebook combines exploratory plots with an ordinary least-squares regression baseline. | Supervised regression | Multiple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](Advertising/README.md) |
-| Used Car Price Prediction | Explore vehicle specifications and ownership details, engineer numerical and categorical features, and estimate used-car prices with linear regression. | Supervised regression | Multiple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](Car-Price-Prediction/README.md) |
-| Diabetes Outcome Classification | Classify the dataset's diabetes outcome from eight numerical measurements using scaled K-nearest neighbors (KNN). This is an educational classification experiment with stored holdout metrics. | Supervised binary classification | K-nearest neighbors (k=7) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](Diabetic_prediction/README.md) |
-| Heart Dataset Classification | Compare several classifiers for the dataset's binary heart-related target using 13 numerical or coded input attributes. KNN, Random Forest, and AdaBoost are fitted; Gradient Boosting and XGBoost are only instantiated. | Supervised binary classification | KNN, Random Forest, AdaBoost | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost (unfitted) | [Project](heart_patient/README.md) |
-| Iris Flower Classification | Predict iris species from four flower measurements using standardization and a five-neighbor classifier. | Supervised multiclass classification | K-nearest neighbors (k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](Iris_classification/README.md) |
-| Loan Approval Classification | Predict recorded loan approval status from applicant attributes with label encoding, training-set oversampling, and Bernoulli Naive Bayes. | Supervised binary classification | SMOTE + Bernoulli Naive Bayes | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, imbalanced-learn | [Project](Loan_approval_prediction/README.md) |
-| Lung Classification Notebook and Diabetes Demo App | This folder contains two different workflows: a small lung-related KNN notebook and a Streamlit diabetes prediction app backed by MySQL. Their features, saved artifacts, and training histories are different. | Supervised binary classification; local app | KNN (lung k=5; separate diabetes k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](Lung_cancer_prediction/README.md) |
-| Startup Profit Prediction | Estimate startup profit from research and development spending, administration spending, marketing spending, and state. The notebook demonstrates categorical encoding alongside a multiple linear regression model. | Supervised regression | Multiple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](profit_analysis/README.md) |
-| Salary Prediction from Experience | Fit a straight-line relationship between years of experience and salary, then inspect six held-out predictions and their absolute errors. | Supervised regression | Simple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](salary_prediction/README.md) |
-| Seaborn Exploratory Data Analysis Practice | Practice data inspection, categorical and numerical visualization, correlation analysis, and interquartile-range outlier filtering. There is no predictive model or training/test split. | Exploratory data analysis | Descriptive statistics; IQR filtering | Python, pandas, NumPy, Matplotlib, Seaborn | [Project](Seaborn-EDA-Practice/README.md) |
-| Titanic Survival Classification | Explore passenger survival patterns, prepare a compact feature set, and classify the recorded survival outcome using scaled KNN. | Supervised binary classification | K-nearest neighbors (k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](Titanic_survival_prediction/README.md) |
-| Wine Quality Classification | Classify integer wine-quality scores using wine type and 11 physicochemical measurements. The notebook includes deduplication, clipping, scaling, KNN evaluation, and Joblib exports. | Supervised multiclass classification | K-nearest neighbors (k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Joblib | [Project](Wine_quality_prediction/README.md) |
-| Diabetes demo app (within lung folder) | Eight-input inference UI; records predictions in an existing MySQL database | Binary classification inference / application | Saved KNN (k=5), StandardScaler | Streamlit, scikit-learn, Pillow, PyMySQL, MySQL, python-dotenv, pickle | [App documentation](Lung_cancer_prediction/README.md#diabetes-app) |
+| Advertising Sales Prediction | Estimate product sales from TV, radio, and newspaper advertising budgets. The notebook combines exploratory plots with an ordinary least-squares regression baseline. | Supervised regression | Multiple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](advertising-sales-regression/README.md) |
+| Used Car Price Prediction | Explore vehicle specifications and ownership details, engineer numerical and categorical features, and estimate used-car prices with linear regression. | Supervised regression | Multiple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](used-car-price-regression/README.md) |
+| Diabetes Outcome Classification | Classify the dataset's diabetes outcome from eight numerical measurements using scaled K-nearest neighbors (KNN). This is an educational classification experiment with stored holdout metrics. | Supervised binary classification | K-nearest neighbors (k=7) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](diabetes-classification/README.md) |
+| Heart Dataset Classification | Compare several classifiers for the dataset's binary heart-related target using 13 numerical or coded input attributes. KNN, Random Forest, and AdaBoost are fitted; Gradient Boosting and XGBoost are only instantiated. | Supervised binary classification | KNN, Random Forest, AdaBoost | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost (unfitted) | [Project](heart-disease-classification/README.md) |
+| Iris Flower Classification | Predict iris species from four flower measurements using standardization and a five-neighbor classifier. | Supervised multiclass classification | K-nearest neighbors (k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](iris-species-classification/README.md) |
+| Loan Approval Classification | Predict recorded loan approval status from applicant attributes with label encoding, training-set oversampling, and Bernoulli Naive Bayes. | Supervised binary classification | SMOTE + Bernoulli Naive Bayes | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, imbalanced-learn | [Project](loan-approval-classification/README.md) |
+| Lung Classification Notebook and Diabetes Demo App | This folder contains two different workflows: a small lung-related KNN notebook and a Streamlit diabetes prediction app backed by MySQL. Their features, saved artifacts, and training histories are different. | Supervised binary classification; local app | KNN (lung k=5; separate diabetes k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](lung-cancer-and-diabetes-demo/README.md) |
+| Startup Profit Prediction | Estimate startup profit from research and development spending, administration spending, marketing spending, and state. The notebook demonstrates categorical encoding alongside a multiple linear regression model. | Supervised regression | Multiple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](startup-profit-regression/README.md) |
+| Salary Prediction from Experience | Fit a straight-line relationship between years of experience and salary, then inspect six held-out predictions and their absolute errors. | Supervised regression | Simple linear regression | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](salary-experience-regression/README.md) |
+| Seaborn Exploratory Data Analysis Practice | Practice data inspection, categorical and numerical visualization, correlation analysis, and interquartile-range outlier filtering. There is no predictive model or training/test split. | Exploratory data analysis | Descriptive statistics; IQR filtering | Python, pandas, NumPy, Matplotlib, Seaborn | [Project](seaborn-tips-eda/README.md) |
+| Titanic Survival Classification | Explore passenger survival patterns, prepare a compact feature set, and classify the recorded survival outcome using scaled KNN. | Supervised binary classification | K-nearest neighbors (k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn | [Project](titanic-survival-classification/README.md) |
+| Wine Quality Classification | Classify integer wine-quality scores using wine type and 11 physicochemical measurements. The notebook includes deduplication, clipping, scaling, KNN evaluation, and Joblib exports. | Supervised multiclass classification | K-nearest neighbors (k=5) | Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Joblib | [Project](wine-quality-classification/README.md) |
+| Diabetes demo app (within lung folder) | Eight-input inference UI; records predictions in an existing MySQL database | Binary classification inference / application | Saved KNN (k=5), StandardScaler | Streamlit, scikit-learn, Pillow, PyMySQL, MySQL, python-dotenv, pickle | [App documentation](lung-cancer-and-diabetes-demo/README.md#diabetes-app) |
 
 ## Recorded results
 
@@ -46,18 +46,18 @@ These are historical notebook outputs, not newly trained or independently reprod
 
 | Project | Recorded results |
 | --- | --- |
-| [Advertising](Advertising/README.md#model-evaluation-and-results) | MAE: 1.2748262109549338; MAPE (fraction): 0.10880888971170635; MSE: 2.9077569102710896; RMSE: 1.7052146229349223; R²: 0.9059011844150826 |
-| [Car-Price-Prediction](Car-Price-Prediction/README.md#model-evaluation-and-results) | MAE: 3.1540307087237927; MSE: 53.315980347269274; RMSE: 7.301779259007305; R²: 0.5667462986640094 |
-| [Diabetic_prediction](Diabetic_prediction/README.md#model-evaluation-and-results) | Accuracy: 79.65% |
-| [heart_patient](heart_patient/README.md#model-evaluation-and-results) | KNN accuracy: 88.29%; Random Forest accuracy: 99.02%; AdaBoost accuracy (%): 88.78048780487805 |
-| [Iris_classification](Iris_classification/README.md#model-evaluation-and-results) | Accuracy: 100.00% |
-| [Loan_approval_prediction](Loan_approval_prediction/README.md#model-evaluation-and-results) | Accuracy (fraction): 0.7642276422764228 |
-| [Lung_cancer_prediction](Lung_cancer_prediction/README.md#model-evaluation-and-results) | Lung notebook accuracy: 100.0% |
-| [profit_analysis](profit_analysis/README.md#model-evaluation-and-results) | R²: 0.8987266414319133 |
-| [salary_prediction](salary_prediction/README.md#model-evaluation-and-results) | No aggregate metric; six prediction/error rows |
-| [Seaborn-EDA-Practice](Seaborn-EDA-Practice/README.md#key-findings) | EDA only; no predictive evaluation |
-| [Titanic_survival_prediction](Titanic_survival_prediction/README.md#model-evaluation-and-results) | Accuracy (%): 80.41958041958041 |
-| [Wine_quality_prediction](Wine_quality_prediction/README.md#model-evaluation-and-results) | Accuracy: 51.28% |
+| [advertising-sales-regression](advertising-sales-regression/README.md#model-evaluation-and-results) | MAE: 1.2748262109549338; MAPE (fraction): 0.10880888971170635; MSE: 2.9077569102710896; RMSE: 1.7052146229349223; R²: 0.9059011844150826 |
+| [used-car-price-regression](used-car-price-regression/README.md#model-evaluation-and-results) | MAE: 3.1540307087237927; MSE: 53.315980347269274; RMSE: 7.301779259007305; R²: 0.5667462986640094 |
+| [diabetes-classification](diabetes-classification/README.md#model-evaluation-and-results) | Accuracy: 79.65% |
+| [heart-disease-classification](heart-disease-classification/README.md#model-evaluation-and-results) | KNN accuracy: 88.29%; Random Forest accuracy: 99.02%; AdaBoost accuracy (%): 88.78048780487805 |
+| [iris-species-classification](iris-species-classification/README.md#model-evaluation-and-results) | Accuracy: 100.00% |
+| [loan-approval-classification](loan-approval-classification/README.md#model-evaluation-and-results) | Accuracy (fraction): 0.7642276422764228 |
+| [lung-cancer-and-diabetes-demo](lung-cancer-and-diabetes-demo/README.md#model-evaluation-and-results) | Lung notebook accuracy: 100.0% |
+| [startup-profit-regression](startup-profit-regression/README.md#model-evaluation-and-results) | R²: 0.8987266414319133 |
+| [salary-experience-regression](salary-experience-regression/README.md#model-evaluation-and-results) | No aggregate metric; six prediction/error rows |
+| [seaborn-tips-eda](seaborn-tips-eda/README.md#key-findings) | EDA only; no predictive evaluation |
+| [titanic-survival-classification](titanic-survival-classification/README.md#model-evaluation-and-results) | Accuracy (%): 80.41958041958041 |
+| [wine-quality-classification](wine-quality-classification/README.md#model-evaluation-and-results) | Accuracy: 51.28% |
 
 The saved diabetes app model has no documented evaluation result. Its k=5 / 708-sample metadata differs from the separate diabetes notebook's k=7 / 537-row configuration. The lung notebook's 100% result covers four test examples. The heart dataset contains 717 raw duplicate rows, which limits interpretation of its 99.02% Random Forest accuracy.
 
@@ -88,36 +88,36 @@ This tree reflects all project files after README creation. Git internals, virtu
 ```text
 ML-Projects/
 ├── README.md  # Repository overview and project index
-├── Advertising/  # Advertising Sales Prediction
+├── advertising-sales-regression/  # Advertising Sales Prediction
 │   ├── a5334f6b-a236-474f-ad88-3974a2627ecc.csv  # Tabular dataset
 │   ├── advertising.ipynb  # Analysis notebook and saved outputs
 │   ├── README.md  # Documentation and setup
 │   └── requirements.txt  # Existing Python dependency list
-├── Car-Price-Prediction/  # Used Car Price Prediction
+├── used-car-price-regression/  # Used Car Price Prediction
 │   ├── Car_price_prediction.ipynb  # Analysis notebook and saved outputs
 │   ├── README.md  # Documentation and setup
 │   ├── requirements.txt  # Existing Python dependency list
 │   ├── test-data (1).csv  # Tabular dataset
 │   └── train-data.csv  # Tabular dataset
-├── Diabetic_prediction/  # Diabetes Outcome Classification
+├── diabetes-classification/  # Diabetes Outcome Classification
 │   ├── diabetes.csv  # Tabular dataset
 │   ├── diabetics_prediction.ipynb  # Analysis notebook and saved outputs
 │   └── README.md  # Documentation and setup
-├── heart_patient/  # Heart Dataset Classification
+├── heart-disease-classification/  # Heart Dataset Classification
 │   ├── heart_missining.csv  # Tabular dataset
 │   ├── heart_patient.ipynb  # Analysis notebook and saved outputs
 │   ├── README.md  # Documentation and setup
 │   └── requirements.txt  # Existing Python dependency list
-├── Iris_classification/  # Iris Flower Classification
+├── iris-species-classification/  # Iris Flower Classification
 │   ├── iris (1).csv  # Tabular dataset
 │   ├── iris_flower_classification.ipynb  # Analysis notebook and saved outputs
 │   └── README.md  # Documentation and setup
-├── Loan_approval_prediction/  # Loan Approval Classification
+├── loan-approval-classification/  # Loan Approval Classification
 │   ├── loan_approval (1).ipynb  # Analysis notebook and saved outputs
 │   ├── LoanApprovalPrediction.csv  # Tabular dataset
 │   ├── README.md  # Documentation and setup
 │   └── requirements.txt  # Existing Python dependency list
-├── Lung_cancer_prediction/  # Lung Classification Notebook and Diabetes Demo App
+├── lung-cancer-and-diabetes-demo/  # Lung Classification Notebook and Diabetes Demo App
 │   ├── app.py  # Separate diabetes app and MySQL persistence
 │   ├── diabetic.jpg  # App illustration
 │   ├── gitignore_lung.txt  # Ignore-pattern reference (not an active .gitignore)
@@ -126,22 +126,22 @@ ML-Projects/
 │   ├── lung_cancer_prediction.ipynb  # Analysis notebook and saved outputs
 │   ├── README.md  # Documentation and setup
 │   └── scaler_diabetics.sav  # Diabetes StandardScaler artifact
-├── profit_analysis/  # Startup Profit Prediction
+├── startup-profit-regression/  # Startup Profit Prediction
 │   ├── profit_calculation.ipynb  # Analysis notebook and saved outputs
 │   └── README.md  # Documentation and setup
-├── salary_prediction/  # Salary Prediction from Experience
+├── salary-experience-regression/  # Salary Prediction from Experience
 │   ├── README.md  # Documentation and setup
 │   ├── Salary_Data.csv  # Tabular dataset
 │   └── salary_data.ipynb  # Analysis notebook and saved outputs
-├── Seaborn-EDA-Practice/  # Seaborn Exploratory Data Analysis Practice
+├── seaborn-tips-eda/  # Seaborn Exploratory Data Analysis Practice
 │   ├── README.md  # Documentation and setup
 │   └── Seaborn_EDA_Practice.ipynb  # Analysis notebook and saved outputs
-├── Titanic_survival_prediction/  # Titanic Survival Classification
+├── titanic-survival-classification/  # Titanic Survival Classification
 │   ├── README.md  # Documentation and setup
 │   ├── requirements.txt  # Existing Python dependency list
 │   ├── titanic_survival_prediction.ipynb  # Analysis notebook and saved outputs
 │   └── Titanic-Dataset.csv  # Tabular dataset
-└── Wine_quality_prediction/  # Wine Quality Classification
+└── wine-quality-classification/  # Wine Quality Classification
     ├── knn_wine.pkl  # Wine KNN artifact (Joblib)
     ├── README.md  # Documentation and setup
     ├── scaler_wine.pkl  # Wine StandardScaler artifact (Joblib)
@@ -153,17 +153,17 @@ ML-Projects/
 
 | Dataset | Records | Columns | Target |
 | --- | --- | --- | --- |
-| [Advertising/a5334f6b-a236-474f-ad88-3974a2627ecc.csv](Advertising/a5334f6b-a236-474f-ad88-3974a2627ecc.csv) | 200 | 4 | Sales |
-| [Car-Price-Prediction/test-data (1).csv](Car-Price-Prediction/test-data%20%281%29.csv) | 1,234 | 13 | Absent (unlabelled) |
-| [Car-Price-Prediction/train-data.csv](Car-Price-Prediction/train-data.csv) | 6,019 | 14 | Price |
-| [Diabetic_prediction/diabetes.csv](Diabetic_prediction/diabetes.csv) | 768 | 9 | Outcome |
-| [heart_patient/heart_missining.csv](heart_patient/heart_missining.csv) | 1,025 | 14 | target |
-| [Iris_classification/iris (1).csv](Iris_classification/iris%20%281%29.csv) | 150 | 5 | species |
-| [Loan_approval_prediction/LoanApprovalPrediction.csv](Loan_approval_prediction/LoanApprovalPrediction.csv) | 614 | 13 | Loan_Status |
-| [Lung_cancer_prediction/lung_cancer_examples.csv](Lung_cancer_prediction/lung_cancer_examples.csv) | 20 | 7 | Result |
-| [salary_prediction/Salary_Data.csv](salary_prediction/Salary_Data.csv) | 30 | 2 | Salary |
-| [Titanic_survival_prediction/Titanic-Dataset.csv](Titanic_survival_prediction/Titanic-Dataset.csv) | 891 | 12 | Survived |
-| [Wine_quality_prediction/winequalityN.csv](Wine_quality_prediction/winequalityN.csv) | 6,497 | 13 | quality |
+| [advertising-sales-regression/a5334f6b-a236-474f-ad88-3974a2627ecc.csv](advertising-sales-regression/a5334f6b-a236-474f-ad88-3974a2627ecc.csv) | 200 | 4 | Sales |
+| [used-car-price-regression/test-data (1).csv](used-car-price-regression/test-data%20%281%29.csv) | 1,234 | 13 | Absent (unlabelled) |
+| [used-car-price-regression/train-data.csv](used-car-price-regression/train-data.csv) | 6,019 | 14 | Price |
+| [diabetes-classification/diabetes.csv](diabetes-classification/diabetes.csv) | 768 | 9 | Outcome |
+| [heart-disease-classification/heart_missining.csv](heart-disease-classification/heart_missining.csv) | 1,025 | 14 | target |
+| [iris-species-classification/iris (1).csv](iris-species-classification/iris%20%281%29.csv) | 150 | 5 | species |
+| [loan-approval-classification/LoanApprovalPrediction.csv](loan-approval-classification/LoanApprovalPrediction.csv) | 614 | 13 | Loan_Status |
+| [lung-cancer-and-diabetes-demo/lung_cancer_examples.csv](lung-cancer-and-diabetes-demo/lung_cancer_examples.csv) | 20 | 7 | Result |
+| [salary-experience-regression/Salary_Data.csv](salary-experience-regression/Salary_Data.csv) | 30 | 2 | Salary |
+| [titanic-survival-classification/Titanic-Dataset.csv](titanic-survival-classification/Titanic-Dataset.csv) | 891 | 12 | Survived |
+| [wine-quality-classification/winequalityN.csv](wine-quality-classification/winequalityN.csv) | 6,497 | 13 | quality |
 | 50_Startups.csv (remote; profit notebook) | 50 (saved output) | 5 | Profit |
 | Seaborn tips (remote/cache; EDA notebook) | 244 raw / 243 deduplicated (saved outputs) | 7 | None |
 | Study-hour example (inline data) | 11 raw / 9 retained | 1 | None |
@@ -174,10 +174,10 @@ The four bundled serialized files are:
 
 | Artifact | Purpose | Evidence / limitation |
 | --- | --- | --- |
-| [knn_wine.pkl](Wine_quality_prediction/knn_wine.pkl) | Wine KNN classifier | Notebook Joblib export and static class metadata; no inference test |
-| [scaler_wine.pkl](Wine_quality_prediction/scaler_wine.pkl) | Wine StandardScaler | Does not contain preceding imputation/mapping/clipping |
-| [knn_diabetics.sav](Lung_cancer_prediction/knn_diabetics.sav) | Separate diabetes app KNN | Static metadata: k=5, 8 inputs, 708 fitted samples, scikit-learn 1.6.1 |
-| [scaler_diabetics.sav](Lung_cancer_prediction/scaler_diabetics.sav) | Separate diabetes app StandardScaler | Eight diabetes feature names; scikit-learn 1.6.1 |
+| [knn_wine.pkl](wine-quality-classification/knn_wine.pkl) | Wine KNN classifier | Notebook Joblib export and static class metadata; no inference test |
+| [scaler_wine.pkl](wine-quality-classification/scaler_wine.pkl) | Wine StandardScaler | Does not contain preceding imputation/mapping/clipping |
+| [knn_diabetics.sav](lung-cancer-and-diabetes-demo/knn_diabetics.sav) | Separate diabetes app KNN | Static metadata: k=5, 8 inputs, 708 fitted samples, scikit-learn 1.6.1 |
+| [scaler_diabetics.sav](lung-cancer-and-diabetes-demo/scaler_diabetics.sav) | Separate diabetes app StandardScaler | Eight diabetes feature names; scikit-learn 1.6.1 |
 
 The lung notebook includes export calls for `knn_lung.sav` and `scaler_lung.sav`, but these files are absent. Other modelling folders do not contain model/scaler files. Plots and tables are embedded notebook outputs, not separate exported images or reports.
 
@@ -221,16 +221,16 @@ Install the notebooks' common imports and interface:
 python -m pip install numpy pandas matplotlib seaborn "scikit-learn>=1.4" jupyter
 ```
 
-Use the selected project's existing `requirements.txt` where present. Only Advertising, Car-Price-Prediction, heart_patient, Loan_approval_prediction, and Titanic_survival_prediction have one. The lists are mostly unpinned, and the heart manifest does not include Jupyter.
+Use the selected project's existing `requirements.txt` where present. Only advertising-sales-regression, used-car-price-regression, heart-disease-classification, loan-approval-classification, and titanic-survival-classification have one. The lists are mostly unpinned, and the heart manifest does not include Jupyter.
 
 | Project | Additional package |
 | --- | --- |
-| Loan_approval_prediction | `imbalanced-learn` |
-| heart_patient | `xgboost` (imported even though it is not trained) |
-| Wine_quality_prediction | `joblib` |
-| Lung_cancer_prediction diabetes app | `streamlit`, `pillow`, `pymysql`, `python-dotenv`; see artifact-version instructions |
+| loan-approval-classification | `imbalanced-learn` |
+| heart-disease-classification | `xgboost` (imported even though it is not trained) |
+| wine-quality-classification | `joblib` |
+| lung-cancer-and-diabetes-demo diabetes app | `streamlit`, `pillow`, `pymysql`, `python-dotenv`; see artifact-version instructions |
 
-The 1.4 lower bound supports `root_mean_squared_error`, imported by Advertising and profit_analysis. The separate diabetes app artifacts record scikit-learn 1.6.1; follow the [app setup](Lung_cancer_prediction/README.md#diabetes-app) in a separate environment when reproducing that runtime. No packages were installed during documentation.
+The 1.4 lower bound supports `root_mean_squared_error`, imported by advertising-sales-regression and startup-profit-regression. The separate diabetes app artifacts record scikit-learn 1.6.1; follow the [app setup](lung-cancer-and-diabetes-demo/README.md#diabetes-app) in a separate environment when reproducing that runtime. No packages were installed during documentation.
 
 ## Running the projects
 
@@ -242,7 +242,7 @@ The 1.4 lower bound supports `root_mean_squared_error`, imported by Advertising 
 
 Startup profit requires its recorded remote CSV URL. EDA loads Seaborn tips from the network or cache. No network fetch is needed to read existing notebook outputs.
 
-Follow the [diabetes app instructions](Lung_cancer_prediction/README.md#diabetes-app) for its separate runtime. It needs a provisioned MySQL database/table and database environment variables, and writes history when a prediction is requested. It is separate from the lung notebook.
+Follow the [diabetes app instructions](lung-cancer-and-diabetes-demo/README.md#diabetes-app) for its separate runtime. It needs a provisioned MySQL database/table and database environment variables, and writes history when a prediction is requested. It is separate from the lung notebook.
 
 ## Reproducibility and known limitations
 
@@ -268,4 +268,4 @@ Verification covers project-index completeness, trees/tables, relative links and
 
 ## Author information
 
-Repository-wide author/contact details are not established by the current files. Earlier documentation for [startup profit analysis](profit_analysis/README.md#attribution) credits **Ajith**; that attribution is preserved for that project only. No account handle, personal path, or repository-wide authorship is inferred from the execution environment.
+Repository-wide author/contact details are not established by the current files. Earlier documentation for [startup profit analysis](startup-profit-regression/README.md#attribution) credits **Ajith**; that attribution is preserved for that project only. No account handle, personal path, or repository-wide authorship is inferred from the execution environment.

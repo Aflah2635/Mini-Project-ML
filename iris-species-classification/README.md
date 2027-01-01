@@ -66,7 +66,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Iris_classification/
+iris-species-classification/
 ├── iris (1).csv  # Local tabular dataset used by the notebook
 ├── iris_flower_classification.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 └── README.md  # Project documentation, dataset schema, results, setup, and limitations
@@ -130,7 +130,7 @@ No model, scaler, or prediction export is present.
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Iris_classification"
+cd "iris-species-classification"
 python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```

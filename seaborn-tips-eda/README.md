@@ -60,7 +60,7 @@ The main dataset is Seaborn's `tips`, loaded through `sns.load_dataset('tips')`.
 ## File and folder structure
 
 ```text
-Seaborn-EDA-Practice/
+seaborn-tips-eda/
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
 └── Seaborn_EDA_Practice.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 ```
@@ -96,7 +96,7 @@ Charts, tables, and the filtered DataFrame are embedded in notebook outputs. No 
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Seaborn-EDA-Practice"
+cd "seaborn-tips-eda"
 python -m pip install numpy pandas matplotlib seaborn jupyter
 jupyter notebook
 ```

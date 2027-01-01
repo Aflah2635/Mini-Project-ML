@@ -63,7 +63,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-salary_prediction/
+salary-experience-regression/
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
 ├── Salary_Data.csv  # Local tabular dataset used by the notebook
 └── salary_data.ipynb  # Main analysis with embedded tables, plots, and saved outputs
@@ -127,7 +127,7 @@ No model or prediction file is exported; the comparison table and chart are embe
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "salary_prediction"
+cd "salary-experience-regression"
 python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```

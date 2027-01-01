@@ -61,7 +61,7 @@ The notebook reads `50_Startups.csv` directly from `https://raw.githubuserconten
 ## File and folder structure
 
 ```text
-profit_analysis/
+startup-profit-regression/
 ├── profit_calculation.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 └── README.md  # Project documentation, dataset schema, results, setup, and limitations
 ```
@@ -111,7 +111,7 @@ No CSV, model, fitted encoder, or prediction file is saved locally; plots and re
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "profit_analysis"
+cd "startup-profit-regression"
 python -m pip install numpy pandas matplotlib seaborn "scikit-learn>=1.4" jupyter
 jupyter notebook
 ```

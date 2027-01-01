@@ -65,7 +65,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Advertising/
+advertising-sales-regression/
 ├── a5334f6b-a236-474f-ad88-3974a2627ecc.csv  # Local tabular dataset used by the notebook
 ├── advertising.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
@@ -122,7 +122,7 @@ No model, scaler, prediction CSV, or export code is present; predictions and plo
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Advertising"
+cd "advertising-sales-regression"
 python -m pip install -r requirements.txt
 jupyter notebook
 ```

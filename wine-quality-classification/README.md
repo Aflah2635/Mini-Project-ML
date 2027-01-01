@@ -76,7 +76,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Wine_quality_prediction/
+wine-quality-classification/
 ├── knn_wine.pkl  # Wine KNN classifier artifact; exported by notebook
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
 ├── scaler_wine.pkl  # Wine StandardScaler artifact; exported by notebook
@@ -149,7 +149,7 @@ Matrix rows are actual classes and columns are predicted classes, in the stated 
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Wine_quality_prediction"
+cd "wine-quality-classification"
 python -m pip install numpy pandas matplotlib seaborn scikit-learn joblib jupyter
 jupyter notebook
 ```

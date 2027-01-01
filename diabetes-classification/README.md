@@ -70,7 +70,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Diabetic_prediction/
+diabetes-classification/
 ├── diabetes.csv  # Local tabular dataset used by the notebook
 ├── diabetics_prediction.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 └── README.md  # Project documentation, dataset schema, results, setup, and limitations
@@ -148,7 +148,7 @@ No model or scaler export is implemented in this folder. The similarly named dia
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Diabetic_prediction"
+cd "diabetes-classification"
 python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```

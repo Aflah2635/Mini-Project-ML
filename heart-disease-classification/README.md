@@ -76,7 +76,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-heart_patient/
+heart-disease-classification/
 ├── heart_missining.csv  # Local tabular dataset used by the notebook
 ├── heart_patient.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
@@ -158,7 +158,7 @@ No trained models, scalers, or exported predictions are saved as separate files.
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "heart_patient"
+cd "heart-disease-classification"
 python -m pip install -r requirements.txt
 python -m pip install jupyter
 jupyter notebook

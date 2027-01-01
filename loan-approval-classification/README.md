@@ -75,7 +75,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Loan_approval_prediction/
+loan-approval-classification/
 ├── loan_approval (1).ipynb  # Main analysis with embedded tables, plots, and saved outputs
 ├── LoanApprovalPrediction.csv  # Local tabular dataset used by the notebook
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
@@ -130,7 +130,7 @@ No model, encoder, resampled dataset, or prediction export is present.
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Loan_approval_prediction"
+cd "loan-approval-classification"
 python -m pip install -r requirements.txt
 jupyter notebook
 ```

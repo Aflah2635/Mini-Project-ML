@@ -73,7 +73,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Titanic_survival_prediction/
+titanic-survival-classification/
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
 ├── requirements.txt  # Existing pip dependency list; not a locked environment
 ├── Titanic-Dataset.csv  # Local tabular dataset used by the notebook
@@ -139,7 +139,7 @@ No model, scaler, or prediction export is present.
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Titanic_survival_prediction"
+cd "titanic-survival-classification"
 python -m pip install -r requirements.txt
 jupyter notebook
 ```

@@ -75,7 +75,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Lung_cancer_prediction/
+lung-cancer-and-diabetes-demo/
 ├── app.py  # Streamlit diabetes inference UI and MySQL history inserts
 ├── diabetic.jpg  # Diabetes-themed illustration displayed by app.py
 ├── gitignore_lung.txt  # Ignore-pattern reference; filename is not recognized as .gitignore
@@ -173,7 +173,7 @@ Run from this project directory so relative image/artifact paths resolve. Predic
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Lung_cancer_prediction"
+cd "lung-cancer-and-diabetes-demo"
 python -m pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```

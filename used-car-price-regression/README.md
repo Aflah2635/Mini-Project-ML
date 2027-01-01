@@ -95,7 +95,7 @@ Counts below were calculated read-only from bundled CSVs before preprocessing. T
 ## File and folder structure
 
 ```text
-Car-Price-Prediction/
+used-car-price-regression/
 ├── Car_price_prediction.ipynb  # Main analysis with embedded tables, plots, and saved outputs
 ├── README.md  # Project documentation, dataset schema, results, setup, and limitations
 ├── requirements.txt  # Existing pip dependency list; not a locked environment
@@ -155,7 +155,7 @@ No serialized model, scaler, or prediction file is present; the trained estimato
 Use Python 3 and a dedicated virtual environment as described in the [repository setup](../README.md#installation). From the repository root:
 
 ```bash
-cd "Car-Price-Prediction"
+cd "used-car-price-regression"
 python -m pip install -r requirements.txt
 jupyter notebook
 ```
